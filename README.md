@@ -37,7 +37,7 @@ Below is the complete schematic (Block Diagram) of our **5-Stage Pipelined CPU**
     * **Primary:** Utilized **Block Diagrams (Schematic)** within Intel Quartus for the majority of functional blocks and system interconnections (Datapath, Top-level).
     * **Secondary:** Used Hardware Description Language (**Verilog/SystemVerilog**) to implement **only one specific functional block**, which was then integrated into the main schematic.
 * **Synthesis Tool:** Intel Quartus Prime.
-* **Simulation Tool:** ModelSim / QuestaSim.
+* **Simulation Tool:** ModelSim / VWF.
 * **Architecture:** 16-bit Custom ISA (RISC-like).
 
 ## ✨ Key Features
@@ -73,9 +73,9 @@ We compared the Single Cycle and Pipeline implementations using two test code se
     * Launch **Quartus Prime**.
     * Open the project file `.qpf` or the main Block Design File (`.bdf`).
 3.  **Run Simulation:**
-    * Open **ModelSim**.
+    * Open **ModelSim** or **VWF** (during the coursework project).
     * Load the testbench files (`testbench_code1.v` or `testbench_code2.v`).
-    * Run the simulation to view waveforms for `clk`, `reset`, `pc`, and register values.
+    * Simulate to view waveforms for `clk`, `reset`, `pc`, and register values.
 
 ## 👥 Contributors (Group 5)
 
