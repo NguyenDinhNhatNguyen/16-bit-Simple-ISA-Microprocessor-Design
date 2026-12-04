@@ -5,7 +5,7 @@ Course project for Digital Logic Design (CE118.Q17), University of Information T
 We designed a small 16-bit processor for our own instruction set, in two microarchitectures: a single-cycle CPU and a 5-stage pipeline. The repository holds the project in two forms:
 
 - `schematic/`: the original course version, drawn as block diagrams (`.bdf`) in Intel Quartus.
-- `verilog/`: the same two CPUs written in Verilog after the course, with a testbench, an assembler and an instruction-set simulator. It runs in simulation only.
+- `verilog/`: the same two CPUs written in Verilog after the course by Nguyen Dinh Nhat Nguyen alone, with a testbench, an assembler and an instruction-set simulator. It runs in simulation only.
 
 - Final report: [Google Drive](https://drive.google.com/file/d/1gGBJraUPlhSF006yLMsuC_4IYFpdPllr/view?usp=drive_link)
 - Slides: [Google Slides](https://docs.google.com/presentation/d/1hUMmPVYDNky4DM_HWBfWwcrabGu8j4-2/edit?usp=drive_link&ouid=111706927544390513706&rtpof=true&sd=true)
@@ -180,4 +180,4 @@ Test programs: `load_imm` (the original `test.hex`), `alu_test` (every ALU funct
 | 9 | Nguyen Dinh Nhat Nguyen | 23521043 | Main datapath (schematic and system), slides, report support |
 | 10 | Le Hung Phat | 23521139 | Control unit |
 
-The Verilog version was added after the course.
+The table above covers the course project (the schematic version). The Verilog version in `verilog/` is a personal follow-up by Nguyen Dinh Nhat Nguyen alone, done after the course and not part of the graded group work.
